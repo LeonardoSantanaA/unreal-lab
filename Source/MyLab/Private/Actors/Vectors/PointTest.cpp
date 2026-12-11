@@ -1,16 +1,16 @@
 // LeonardoSantanaA Copyright.
 
 
-#include "Actors/Vectors/DotTest.h"
+#include "Actors/Vectors/PointTest.h"
 
 // Sets default values
-ADotTest::ADotTest()
+APointTest::APointTest()
 {
 	PrimaryActorTick.bCanEverTick = false;
 
 }
 
-void ADotTest::BeginPlay()
+void APointTest::BeginPlay()
 {
 	Super::BeginPlay();
 	

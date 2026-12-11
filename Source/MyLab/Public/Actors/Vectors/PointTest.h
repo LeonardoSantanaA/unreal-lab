@@ -4,15 +4,15 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
-#include "DotTest.generated.h"
+#include "PointTest.generated.h"
 
 UCLASS()
-class MYLAB_API ADotTest : public AActor
+class MYLAB_API APointTest : public AActor
 {
 	GENERATED_BODY()
 	
 public:	
-	ADotTest();
+	APointTest();
 
 protected:
 	virtual void BeginPlay() override;
